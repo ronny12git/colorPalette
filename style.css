@@ -1,0 +1,101 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto:200,300,regular,500,600,700,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0)  ;
+}
+.sync-icon{
+    color: rgb(0, 0, 0);
+    margin-right: 2px;
+}
+
+.container{
+    background-color: rgb(68, 78, 46);
+    width: 600px;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+button{
+    border: none;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    transition: transform 0.3s ease;
+}
+
+button:hover{
+    background-color: #45a049;
+    transform: translateY(-5px);
+}
+button:active{
+    transform: translateY(0);
+}
+
+.palette-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.actual-color{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(64, 144, 64);
+    border-radius: 8px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.actual-color:hover{
+    transform: translateY(-8px);
+    box-shadow: 2px 4px 6px 2px salmon;
+}
+
+.fa-copy {
+    cursor: pointer;
+    font-size: 14px; /* Make it bigger */
+    color: white; /* Make it visible */
+    transition: color 0.3s ease;
+}
+
+.fa-copy:hover {
+    color: #4CAF50; /* Change color on hover */
+}
+
+.color-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* This will stack: color box → hex code → copy icon */
+}
+
+.color-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px; /* Space between hex code and copy icon */
+}

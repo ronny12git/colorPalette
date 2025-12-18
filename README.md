@@ -1,0 +1,2 @@
+# colorPalette
+Color palette generator
